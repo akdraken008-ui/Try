@@ -1,0 +1,6 @@
+{
+  "name": "Blue Lock: Egoist",
+  "description": "Horizontal Blue Lock football manager featuring elite egoist strikers, high-stakes progression training, custom jerseys, dynamic scouting, and intensive penalty kick shootouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
